@@ -1,0 +1,5 @@
+# Install PyTorch/torchvision for your CPU/CUDA configuration first if needed.
+git+https://github.com/facebookresearch/vggt.git
+opencv-python
+numpy
+scipy

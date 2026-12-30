@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Experimental results and caches
+results/
+cache/
+logs/
+*.log
+
+# COLMAP
+colmap/*.db*
+colmap/sparse/
+colmap/dense/
+colmap/results/
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Generated reconstructions
+*.ply
+*.npz
+
+# Compressed files
+*.zip
+*.tar.gz
+
+# Environment variables
+.env
