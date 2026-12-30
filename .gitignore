@@ -42,3 +42,4 @@ colmap/results/
 
 # Environment variables
 .env
+Miniforge3.sh
