@@ -1,0 +1,31 @@
+{
+  "method": "VGGT",
+  "model": "facebook/VGGT-1B",
+  "device": "cuda",
+  "input_new": 10,
+  "input_old": 5,
+  "predicted_poses": 15,
+  "points3D": 173931,
+  "points3D_new": 134885,
+  "confidence_threshold": 1.00007963180542,
+  "inference_s": 3.6972060279999823,
+  "preprocessing_s": 0.3715176489999976,
+  "peak_gpu_GiB": 6.875422954559326,
+  "image_names": [
+    "new/f_0082412.png",
+    "new/f_0082452.png",
+    "new/f_0082492.png",
+    "new/f_0082518.png",
+    "new/f_0082558.png",
+    "new/f_0082620.png",
+    "new/f_0082642.png",
+    "new/f_0082670.png",
+    "new/f_0082702.png",
+    "new/f_0082724.png",
+    "old/f_0064556.png",
+    "old/f_0064636.png",
+    "old/f_0064722.png",
+    "old/f_0064886.png",
+    "old/f_0064962.png"
+  ]
+}

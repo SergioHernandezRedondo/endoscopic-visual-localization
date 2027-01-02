@@ -1,0 +1,19 @@
+{
+  "pairs": 145,
+  "seconds": 201.5449739390001,
+  "device": "cuda",
+  "coarse": [
+    420,
+    560
+  ],
+  "upsample": [
+    480,
+    640
+  ],
+  "confidence": 0.5,
+  "fb_threshold_px": 10.0,
+  "epipolar_threshold_px": 8.0,
+  "sfm": "results/sfm/sift_guided/robust",
+  "peak_allocated_gib": 2.1654086112976074,
+  "peak_reserved_gib": 4.283203125
+}

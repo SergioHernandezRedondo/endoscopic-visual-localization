@@ -1,0 +1,165 @@
+{
+  "mode": "robust",
+  "matcher": "sift",
+  "new_total": 29,
+  "old_total": 5,
+  "registered_new": 27,
+  "registered_old": 5,
+  "unregistered": [
+    "new/f_0082858.png",
+    "new/f_0082912.png"
+  ],
+  "keypoints": 69521,
+  "raw_matches": 86197,
+  "geometric_inliers": 11914,
+  "points3D": 2375,
+  "map_observations": 7473,
+  "map_rmse_px": 1.675229173740701,
+  "mean_track_length": 3.146526315789474,
+  "old": {
+    "old/f_0064556.png": {
+      "candidates_2d3d": 55,
+      "pnp_inliers": 29,
+      "registered": true,
+      "rigid_rmse_px": 8.199790959467098,
+      "rmse_px": 8.199790959467098,
+      "positive_depth": 29,
+      "rmse_without_deformation_px": 8.199790959467098
+    },
+    "old/f_0064636.png": {
+      "candidates_2d3d": 43,
+      "pnp_inliers": 9,
+      "registered": true,
+      "rigid_rmse_px": 5.9006294023662615,
+      "rmse_px": 5.9006294023662615,
+      "positive_depth": 9,
+      "rmse_without_deformation_px": 5.9006294023662615
+    },
+    "old/f_0064722.png": {
+      "candidates_2d3d": 42,
+      "pnp_inliers": 26,
+      "registered": true,
+      "rigid_rmse_px": 7.431902130260001,
+      "rmse_px": 7.431902130260001,
+      "positive_depth": 26,
+      "rmse_without_deformation_px": 7.431902130260001
+    },
+    "old/f_0064886.png": {
+      "candidates_2d3d": 52,
+      "pnp_inliers": 10,
+      "registered": true,
+      "rigid_rmse_px": 5.4822903978648725,
+      "rmse_px": 5.4822903978648725,
+      "positive_depth": 10,
+      "rmse_without_deformation_px": 5.4822903978648725
+    },
+    "old/f_0064962.png": {
+      "candidates_2d3d": 54,
+      "pnp_inliers": 23,
+      "registered": true,
+      "rigid_rmse_px": 7.853634528414748,
+      "rmse_px": 7.853634528414748,
+      "positive_depth": 23,
+      "rmse_without_deformation_px": 7.853634528414748
+    }
+  },
+  "ba_history": [
+    {
+      "before": 0.7391679045061822,
+      "after": 0.6989153920648434,
+      "nfev": 6,
+      "converged": true,
+      "observations": 738
+    },
+    {
+      "before": 1.5041599381904982,
+      "after": 1.1498077672836216,
+      "nfev": 50,
+      "converged": false,
+      "observations": 2215
+    },
+    {
+      "before": 1.5975667567510938,
+      "after": 1.3735682520328563,
+      "nfev": 22,
+      "converged": true,
+      "observations": 3266
+    },
+    {
+      "before": 1.7156982568157748,
+      "after": 1.5134400551475329,
+      "nfev": 50,
+      "converged": false,
+      "observations": 4603
+    },
+    {
+      "before": 1.7431890918872606,
+      "after": 1.6056945930982205,
+      "nfev": 50,
+      "converged": false,
+      "observations": 5580
+    },
+    {
+      "before": 1.7682143173090847,
+      "after": 1.6603071674411007,
+      "nfev": 50,
+      "converged": false,
+      "observations": 6508
+    },
+    {
+      "before": 1.7498452823547885,
+      "after": 1.6741116711159556,
+      "nfev": 50,
+      "converged": false,
+      "observations": 7257
+    },
+    {
+      "before": 1.7205406093872835,
+      "after": 1.6873984258465118,
+      "nfev": 50,
+      "converged": false,
+      "observations": 7487
+    }
+  ],
+  "times_s": {
+    "frontend_including_cache_read": 298.13549675800004,
+    "mapping": 24.31004325999993,
+    "localization": 0.692721272000199
+  },
+  "parameters": {
+    "matcher": "sift",
+    "device": "cpu",
+    "glue_threshold": 0.1,
+    "max_features": 4096,
+    "contrast": 0.01,
+    "ratio": 0.85,
+    "sp_max_dist": 2.0,
+    "epipolar": 3.0,
+    "reproj": 5.0,
+    "min_seed": 30,
+    "min_pnp": 12,
+    "min_angle": 1.5,
+    "seed_candidates": 30,
+    "max_points": 8000,
+    "ba_every": 4,
+    "ba_iters": 50,
+    "loss_scale": 5.0,
+    "elastic": 20.0,
+    "viscous": 10.0,
+    "anchor": 10.0,
+    "neighbors": 6,
+    "deform_iters": 80,
+    "no_cache": false,
+    "no_plot": false,
+    "old_epipolar": 8.0,
+    "old_ransac_iters": 10000,
+    "old_reproj": 20.0,
+    "old_min_pnp": 6,
+    "old_pnp_iters": 10000,
+    "guided_matching": true,
+    "guided_epipolar": 8.0,
+    "guided_ratio": 0.8,
+    "guided_sp_max_dist": 0.8,
+    "guided_min_inliers": 8
+  }
+}

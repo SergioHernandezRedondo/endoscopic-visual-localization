@@ -1,0 +1,16 @@
+{
+  "sift_guided/robust": {
+    "scale": 3.981432469064593,
+    "reference_radius": 1.6699984951652422,
+    "new_common": 27,
+    "old_common": 5,
+    "new_alignment_rmse": 0.40100803253634615
+  },
+  "COLMAP": {
+    "scale": 9.508839612483138,
+    "reference_radius": 3.993075368063359,
+    "new_common": 28,
+    "old_common": 5,
+    "new_alignment_rmse": 1.0359641757601257
+  }
+}

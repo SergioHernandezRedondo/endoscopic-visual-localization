@@ -1,0 +1,9 @@
+{
+  "sift_guided/robust": {
+    "scale": 4.333578743023532,
+    "reference_radius": 1.578957435013846,
+    "new_common": 10,
+    "old_common": 5,
+    "new_alignment_rmse": 0.265636751332249
+  }
+}

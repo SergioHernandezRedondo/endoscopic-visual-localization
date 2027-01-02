@@ -1,0 +1,2 @@
+old,new,status,old_coverage_pct,new_coverage_pct,old_fb_mean_px,new_fb_mean_px,inference_s
+old/f_0064556.png,new/f_0082412.png,no_support,0.0,0.0,,,3.445523015000049

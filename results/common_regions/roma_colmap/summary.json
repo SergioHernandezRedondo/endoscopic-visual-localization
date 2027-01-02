@@ -1,0 +1,19 @@
+{
+  "pairs": 145,
+  "seconds": 205.50389321499983,
+  "device": "cuda",
+  "coarse": [
+    420,
+    560
+  ],
+  "upsample": [
+    480,
+    640
+  ],
+  "confidence": 0.5,
+  "fb_threshold_px": 10.0,
+  "epipolar_threshold_px": 8.0,
+  "sfm": "colmap/results/txt",
+  "peak_allocated_gib": 2.1654086112976074,
+  "peak_reserved_gib": 4.283203125
+}

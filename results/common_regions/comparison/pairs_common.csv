@@ -1,0 +1,1351 @@
+method,old,new,side,coverage_pct
+Sparse,old/f_0064556.png,new/f_0082412.png,old,0.0
+Sparse,old/f_0064556.png,new/f_0082412.png,new,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082412.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082412.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082412.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082412.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082412.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082412.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082412.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082412.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082452.png,old,0.0
+Sparse,old/f_0064556.png,new/f_0082452.png,new,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082452.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082452.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082452.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082452.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082452.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082452.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082452.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082452.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082492.png,old,0.032839891010284616
+Sparse,old/f_0064556.png,new/f_0082492.png,new,0.03231993363053992
+RoMa confidence,old/f_0064556.png,new/f_0082492.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082492.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082492.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082492.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082492.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082492.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082492.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082492.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082518.png,old,0.032839891010284616
+Sparse,old/f_0064556.png,new/f_0082518.png,new,0.03235585868487008
+RoMa confidence,old/f_0064556.png,new/f_0082518.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082518.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082518.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082518.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082518.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082518.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082518.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082518.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082558.png,old,0.032839891010284616
+Sparse,old/f_0064556.png,new/f_0082558.png,new,0.03234589126499573
+RoMa confidence,old/f_0064556.png,new/f_0082558.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082558.png,new,0.17566532784504485
+RoMa FB,old/f_0064556.png,new/f_0082558.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082558.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082558.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082558.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082558.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082558.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082620.png,old,0.0
+Sparse,old/f_0064556.png,new/f_0082620.png,new,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082620.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082620.png,new,0.12582679361909865
+RoMa FB,old/f_0064556.png,new/f_0082620.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082620.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082620.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082620.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082620.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082620.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082642.png,old,0.0
+Sparse,old/f_0064556.png,new/f_0082642.png,new,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082642.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082642.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082642.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082642.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082642.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082642.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082642.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082642.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082670.png,old,0.09851967303085386
+Sparse,old/f_0064556.png,new/f_0082670.png,new,0.09709899326765635
+RoMa confidence,old/f_0064556.png,new/f_0082670.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082670.png,new,0.03133882851495787
+RoMa FB,old/f_0064556.png,new/f_0082670.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082670.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082670.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082670.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082670.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082670.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082702.png,old,0.8691773421134741
+Sparse,old/f_0064556.png,new/f_0082702.png,new,0.6083027422378532
+RoMa confidence,old/f_0064556.png,new/f_0082702.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082702.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082702.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082702.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082702.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082702.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082702.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082702.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082724.png,old,0.09851967303085386
+Sparse,old/f_0064556.png,new/f_0082724.png,new,0.09697970170128639
+RoMa confidence,old/f_0064556.png,new/f_0082724.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082724.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082724.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082724.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082724.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082724.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082724.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082724.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082776.png,old,0.032839891010284616
+Sparse,old/f_0064556.png,new/f_0082776.png,new,0.03232208925294197
+RoMa confidence,old/f_0064556.png,new/f_0082776.png,old,0.07990295477105533
+RoMa confidence,old/f_0064556.png,new/f_0082776.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082776.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082776.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082776.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082776.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082776.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082776.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082864.png,old,0.6211281880199184
+Sparse,old/f_0064556.png,new/f_0082864.png,new,0.5456598702703187
+RoMa confidence,old/f_0064556.png,new/f_0082864.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082864.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082864.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082864.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082864.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082864.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082864.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082864.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082868.png,old,2.3582169354052005
+Sparse,old/f_0064556.png,new/f_0082868.png,new,1.8797785315836062
+RoMa confidence,old/f_0064556.png,new/f_0082868.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082868.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082868.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082868.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082868.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082868.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082868.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082868.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082872.png,old,2.0001057429597155
+Sparse,old/f_0064556.png,new/f_0082872.png,new,1.6469739467155489
+RoMa confidence,old/f_0064556.png,new/f_0082872.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082872.png,new,1.4218511892930497
+RoMa FB,old/f_0064556.png,new/f_0082872.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082872.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082872.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082872.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082872.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082872.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082876.png,old,1.4928374038167251
+Sparse,old/f_0064556.png,new/f_0082876.png,new,1.323280087569036
+RoMa confidence,old/f_0064556.png,new/f_0082876.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082876.png,new,2.1128814110689254
+RoMa FB,old/f_0064556.png,new/f_0082876.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082876.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082876.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082876.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082876.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082876.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082882.png,old,1.556506580265236
+Sparse,old/f_0064556.png,new/f_0082882.png,new,1.2749868235728514
+RoMa confidence,old/f_0064556.png,new/f_0082882.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082882.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082882.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082882.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082882.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082882.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082882.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082882.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082886.png,old,0.348281565204311
+Sparse,old/f_0064556.png,new/f_0082886.png,new,0.31878727610546626
+RoMa confidence,old/f_0064556.png,new/f_0082886.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082886.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082886.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082886.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082886.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082886.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082886.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082886.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082918.png,old,0.2823783825646242
+Sparse,old/f_0064556.png,new/f_0082918.png,new,0.25780556814330485
+RoMa confidence,old/f_0064556.png,new/f_0082918.png,old,0.23330471323179527
+RoMa confidence,old/f_0064556.png,new/f_0082918.png,new,0.05316049824638901
+RoMa FB,old/f_0064556.png,new/f_0082918.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082918.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082918.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082918.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082918.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082918.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082924.png,old,1.062865678888418
+Sparse,old/f_0064556.png,new/f_0082924.png,new,1.1313017518165944
+RoMa confidence,old/f_0064556.png,new/f_0082924.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082924.png,new,0.002929082408606996
+RoMa FB,old/f_0064556.png,new/f_0082924.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082924.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082924.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082924.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082924.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082924.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082926.png,old,0.8183164678277045
+Sparse,old/f_0064556.png,new/f_0082926.png,new,0.7906892713837397
+RoMa confidence,old/f_0064556.png,new/f_0082926.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082926.png,new,0.3721852837373767
+RoMa FB,old/f_0064556.png,new/f_0082926.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082926.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082926.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082926.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082926.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082926.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082928.png,old,0.8766240294173935
+Sparse,old/f_0064556.png,new/f_0082928.png,new,0.9080083795802859
+RoMa confidence,old/f_0064556.png,new/f_0082928.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082928.png,new,0.549377044360322
+RoMa FB,old/f_0064556.png,new/f_0082928.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082928.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082928.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082928.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082928.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082928.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082942.png,old,0.4003339094587077
+Sparse,old/f_0064556.png,new/f_0082942.png,new,0.4085138058023434
+RoMa confidence,old/f_0064556.png,new/f_0082942.png,old,0.3806001881033213
+RoMa confidence,old/f_0064556.png,new/f_0082942.png,new,1.2569257933047158
+RoMa FB,old/f_0064556.png,new/f_0082942.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082942.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082942.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082942.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082942.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082942.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082946.png,old,0.4696625682581975
+Sparse,old/f_0064556.png,new/f_0082946.png,new,0.4139671488499139
+RoMa confidence,old/f_0064556.png,new/f_0082946.png,old,0.18140130272347696
+RoMa confidence,old/f_0064556.png,new/f_0082946.png,new,0.3459326832435159
+RoMa FB,old/f_0064556.png,new/f_0082946.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082946.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082946.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082946.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082946.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082946.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082952.png,old,0.13135956404113847
+Sparse,old/f_0064556.png,new/f_0082952.png,new,0.12966307447026681
+RoMa confidence,old/f_0064556.png,new/f_0082952.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082952.png,new,0.22132398935939532
+RoMa FB,old/f_0064556.png,new/f_0082952.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082952.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082952.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082952.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082952.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082952.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082958.png,old,0.06567978202056923
+Sparse,old/f_0064556.png,new/f_0082958.png,new,0.06502612103705604
+RoMa confidence,old/f_0064556.png,new/f_0082958.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082958.png,new,0.6280697563658508
+RoMa FB,old/f_0064556.png,new/f_0082958.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082958.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082958.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082958.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082958.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082958.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082968.png,old,0.0
+Sparse,old/f_0064556.png,new/f_0082968.png,new,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082968.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082968.png,new,0.0
+RoMa FB,old/f_0064556.png,new/f_0082968.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082968.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082968.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082968.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082968.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082968.png,new,0.0
+Sparse,old/f_0064556.png,new/f_0082976.png,old,0.0
+Sparse,old/f_0064556.png,new/f_0082976.png,new,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082976.png,old,0.0
+RoMa confidence,old/f_0064556.png,new/f_0082976.png,new,0.060108254077293886
+RoMa FB,old/f_0064556.png,new/f_0082976.png,old,0.0
+RoMa FB,old/f_0064556.png,new/f_0082976.png,new,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082976.png,old,0.0
+RoMa FB SfM,old/f_0064556.png,new/f_0082976.png,new,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082976.png,old,0.0
+RoMa FB COLMAP,old/f_0064556.png,new/f_0082976.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082412.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082412.png,new,0.03235087420718351
+RoMa confidence,old/f_0064636.png,new/f_0082412.png,old,0.06717640553427977
+RoMa confidence,old/f_0064636.png,new/f_0082412.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082412.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082412.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082412.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082412.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082412.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082412.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082452.png,old,0.0
+Sparse,old/f_0064636.png,new/f_0082452.png,new,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082452.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082452.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082452.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082452.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082452.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082452.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082452.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082452.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082492.png,old,0.0
+Sparse,old/f_0064636.png,new/f_0082492.png,new,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082492.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082492.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082492.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082492.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082492.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082492.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082492.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082492.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082518.png,old,0.0
+Sparse,old/f_0064636.png,new/f_0082518.png,new,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082518.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082518.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082518.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082518.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082518.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082518.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082518.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082518.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082558.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082558.png,new,0.03234589126499573
+RoMa confidence,old/f_0064636.png,new/f_0082558.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082558.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082558.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082558.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082558.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082558.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082558.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082558.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082620.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082620.png,new,0.032374338381576724
+RoMa confidence,old/f_0064636.png,new/f_0082620.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082620.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082620.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082620.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082620.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082620.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082620.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082620.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082642.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082642.png,new,0.032350091071741645
+RoMa confidence,old/f_0064636.png,new/f_0082642.png,old,0.0044002012358698534
+RoMa confidence,old/f_0064636.png,new/f_0082642.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082642.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082642.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082642.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082642.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082642.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082642.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082670.png,old,0.06468295816728685
+Sparse,old/f_0064636.png,new/f_0082670.png,new,0.06473266217843757
+RoMa confidence,old/f_0064636.png,new/f_0082670.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082670.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082670.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082670.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082670.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082670.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082670.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082670.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082702.png,old,0.06468295816728685
+Sparse,old/f_0064636.png,new/f_0082702.png,new,0.06466470033190147
+RoMa confidence,old/f_0064636.png,new/f_0082702.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082702.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082702.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082702.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082702.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082702.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082702.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082702.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082724.png,old,0.06468295816728685
+Sparse,old/f_0064636.png,new/f_0082724.png,new,0.06465313446752426
+RoMa confidence,old/f_0064636.png,new/f_0082724.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082724.png,new,0.03042069252156754
+RoMa FB,old/f_0064636.png,new/f_0082724.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082724.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082724.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082724.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082724.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082724.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082776.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082776.png,new,0.03232208925294197
+RoMa confidence,old/f_0064636.png,new/f_0082776.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082776.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082776.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082776.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082776.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082776.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082776.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082776.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082864.png,old,0.16170739541821713
+Sparse,old/f_0064636.png,new/f_0082864.png,new,0.16479660511519695
+RoMa confidence,old/f_0064636.png,new/f_0082864.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082864.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082864.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082864.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082864.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082864.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082864.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082864.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082868.png,old,0.301267111282556
+Sparse,old/f_0064636.png,new/f_0082868.png,new,0.2835930399035234
+RoMa confidence,old/f_0064636.png,new/f_0082868.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082868.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082868.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082868.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082868.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082868.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082868.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082868.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082872.png,old,0.7938696396381861
+Sparse,old/f_0064636.png,new/f_0082872.png,new,0.693551830502735
+RoMa confidence,old/f_0064636.png,new/f_0082872.png,old,0.004986894733985834
+RoMa confidence,old/f_0064636.png,new/f_0082872.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082872.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082872.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082872.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082872.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082872.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082872.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082876.png,old,0.5024296444490728
+Sparse,old/f_0064636.png,new/f_0082876.png,new,0.48261147980827424
+RoMa confidence,old/f_0064636.png,new/f_0082876.png,old,0.5228905801958676
+RoMa confidence,old/f_0064636.png,new/f_0082876.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082876.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082876.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082876.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082876.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082876.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082876.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082882.png,old,0.7291866814708993
+Sparse,old/f_0064636.png,new/f_0082882.png,new,0.6175798848812037
+RoMa confidence,old/f_0064636.png,new/f_0082882.png,old,0.029408011593063523
+RoMa confidence,old/f_0064636.png,new/f_0082882.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082882.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082882.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082882.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082882.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082882.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082882.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082886.png,old,0.1293659163345737
+Sparse,old/f_0064636.png,new/f_0082886.png,new,0.13988575996269714
+RoMa confidence,old/f_0064636.png,new/f_0082886.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082886.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082886.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082886.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082886.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082886.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082886.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082886.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082918.png,old,0.09702443725093028
+Sparse,old/f_0064636.png,new/f_0082918.png,new,0.10076123091686627
+RoMa confidence,old/f_0064636.png,new/f_0082918.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082918.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082918.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082918.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082918.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082918.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082918.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082918.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082924.png,old,0.06468295816728685
+Sparse,old/f_0064636.png,new/f_0082924.png,new,0.06624232524080437
+RoMa confidence,old/f_0064636.png,new/f_0082924.png,old,0.17637473287111663
+RoMa confidence,old/f_0064636.png,new/f_0082924.png,new,0.046264481120561786
+RoMa FB,old/f_0064636.png,new/f_0082924.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082924.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082924.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082924.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082924.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082924.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082926.png,old,0.06468295816728685
+Sparse,old/f_0064636.png,new/f_0082926.png,new,0.06557479429811551
+RoMa confidence,old/f_0064636.png,new/f_0082926.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082926.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082926.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082926.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082926.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082926.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082926.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082926.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082928.png,old,0.1293659163345737
+Sparse,old/f_0064636.png,new/f_0082928.png,new,0.12966297916130692
+RoMa confidence,old/f_0064636.png,new/f_0082928.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082928.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082928.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082928.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082928.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082928.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082928.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082928.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082942.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082942.png,new,0.03256590534324538
+RoMa confidence,old/f_0064636.png,new/f_0082942.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082942.png,new,0.02444289040502091
+RoMa FB,old/f_0064636.png,new/f_0082942.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082942.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082942.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082942.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082942.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082942.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082946.png,old,0.0
+Sparse,old/f_0064636.png,new/f_0082946.png,new,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082946.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082946.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082946.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082946.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082946.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082946.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082946.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082946.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082952.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082952.png,new,0.032415768617566704
+RoMa confidence,old/f_0064636.png,new/f_0082952.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082952.png,new,0.14112987697444004
+RoMa FB,old/f_0064636.png,new/f_0082952.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082952.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082952.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082952.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082952.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082952.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082958.png,old,0.032341479083643425
+Sparse,old/f_0064636.png,new/f_0082958.png,new,0.03251306051852802
+RoMa confidence,old/f_0064636.png,new/f_0082958.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082958.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082958.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082958.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082958.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082958.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082958.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082958.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082968.png,old,0.0
+Sparse,old/f_0064636.png,new/f_0082968.png,new,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082968.png,old,0.00029334674905799027
+RoMa confidence,old/f_0064636.png,new/f_0082968.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082968.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082968.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082968.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082968.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082968.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082968.png,new,0.0
+Sparse,old/f_0064636.png,new/f_0082976.png,old,0.0
+Sparse,old/f_0064636.png,new/f_0082976.png,new,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082976.png,old,0.0
+RoMa confidence,old/f_0064636.png,new/f_0082976.png,new,0.0
+RoMa FB,old/f_0064636.png,new/f_0082976.png,old,0.0
+RoMa FB,old/f_0064636.png,new/f_0082976.png,new,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082976.png,old,0.0
+RoMa FB SfM,old/f_0064636.png,new/f_0082976.png,new,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082976.png,old,0.0
+RoMa FB COLMAP,old/f_0064636.png,new/f_0082976.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082412.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082412.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082412.png,old,0.05762108491852408
+RoMa confidence,old/f_0064722.png,new/f_0082412.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082412.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082412.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082412.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082412.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082412.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082412.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082452.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082452.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082452.png,old,0.03188953172971752
+RoMa confidence,old/f_0064722.png,new/f_0082452.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082452.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082452.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082452.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082452.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082452.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082452.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082492.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082492.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082492.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082492.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082492.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082492.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082492.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082492.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082492.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082492.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082518.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082518.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082518.png,old,0.07521530932112686
+RoMa confidence,old/f_0064722.png,new/f_0082518.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082518.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082518.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082518.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082518.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082518.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082518.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082558.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082558.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082558.png,old,0.49322475741963107
+RoMa confidence,old/f_0064722.png,new/f_0082558.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082558.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082558.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082558.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082558.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082558.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082558.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082620.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082620.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082620.png,old,0.21758190844552094
+RoMa confidence,old/f_0064722.png,new/f_0082620.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082620.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082620.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082620.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082620.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082620.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082620.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082642.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082642.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082642.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082642.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082642.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082642.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082642.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082642.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082642.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082642.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082670.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082670.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082670.png,old,0.020086739526304832
+RoMa confidence,old/f_0064722.png,new/f_0082670.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082670.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082670.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082670.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082670.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082670.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082670.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082702.png,old,0.1474249386401424
+Sparse,old/f_0064722.png,new/f_0082702.png,new,0.12756981698130224
+RoMa confidence,old/f_0064722.png,new/f_0082702.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082702.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082702.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082702.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082702.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082702.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082702.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082702.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082724.png,old,0.09640168787259436
+Sparse,old/f_0064722.png,new/f_0082724.png,new,0.09697970170128639
+RoMa confidence,old/f_0064722.png,new/f_0082724.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082724.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082724.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082724.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082724.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082724.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082724.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082724.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082776.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082776.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082776.png,old,0.0011729482935068515
+RoMa confidence,old/f_0064722.png,new/f_0082776.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082776.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082776.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082776.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082776.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082776.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082776.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082864.png,old,0.6284070482462957
+Sparse,old/f_0064722.png,new/f_0082864.png,new,0.4221932073903617
+RoMa confidence,old/f_0064722.png,new/f_0082864.png,old,0.19126388110996098
+RoMa confidence,old/f_0064722.png,new/f_0082864.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082864.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082864.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082864.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082864.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082864.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082864.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082868.png,old,2.386143375334657
+Sparse,old/f_0064722.png,new/f_0082868.png,new,1.6094777551372
+RoMa confidence,old/f_0064722.png,new/f_0082868.png,old,0.26772544799293885
+RoMa confidence,old/f_0064722.png,new/f_0082868.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082868.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082868.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082868.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082868.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082868.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082868.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082872.png,old,0.7216564375800903
+Sparse,old/f_0064722.png,new/f_0082872.png,new,0.5824628046850269
+RoMa confidence,old/f_0064722.png,new/f_0082872.png,old,9.74338823708804
+RoMa confidence,old/f_0064722.png,new/f_0082872.png,new,0.08635349720621038
+RoMa FB,old/f_0064722.png,new/f_0082872.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082872.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082872.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082872.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082872.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082872.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082876.png,old,2.0951788892766134
+Sparse,old/f_0064722.png,new/f_0082876.png,new,1.4244621816354133
+RoMa confidence,old/f_0064722.png,new/f_0082876.png,old,8.661050199254591
+RoMa confidence,old/f_0064722.png,new/f_0082876.png,new,0.146387997063448
+RoMa FB,old/f_0064722.png,new/f_0082876.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082876.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082876.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082876.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082876.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082876.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082882.png,old,0.9612311265288648
+Sparse,old/f_0064722.png,new/f_0082882.png,new,0.6458682595503041
+RoMa confidence,old/f_0064722.png,new/f_0082882.png,old,17.735271434896973
+RoMa confidence,old/f_0064722.png,new/f_0082882.png,new,1.7593880182355797
+RoMa FB,old/f_0064722.png,new/f_0082882.png,old,1.575122939643013
+RoMa FB,old/f_0064722.png,new/f_0082882.png,new,1.0937178964169052
+RoMa FB SfM,old/f_0064722.png,new/f_0082882.png,old,1.575122939643013
+RoMa FB SfM,old/f_0064722.png,new/f_0082882.png,new,1.0556774767960884
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082882.png,old,1.5464590157204394
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082882.png,new,1.048084281490172
+Sparse,old/f_0064722.png,new/f_0082886.png,old,0.2578286967664748
+Sparse,old/f_0064722.png,new/f_0082886.png,new,0.2626426513585334
+RoMa confidence,old/f_0064722.png,new/f_0082886.png,old,0.347999096829814
+RoMa confidence,old/f_0064722.png,new/f_0082886.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082886.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082886.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082886.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082886.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082886.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082886.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082918.png,old,0.09698816201934778
+Sparse,old/f_0064722.png,new/f_0082918.png,new,0.10076123091686627
+RoMa confidence,old/f_0064722.png,new/f_0082918.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082918.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082918.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082918.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082918.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082918.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082918.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082918.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082924.png,old,0.03232938733978259
+Sparse,old/f_0064722.png,new/f_0082924.png,new,0.033121162620402184
+RoMa confidence,old/f_0064722.png,new/f_0082924.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082924.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082924.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082924.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082924.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082924.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082924.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082924.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082926.png,old,0.118467777644192
+Sparse,old/f_0064722.png,new/f_0082926.png,new,0.11865915158706615
+RoMa confidence,old/f_0064722.png,new/f_0082926.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082926.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082926.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082926.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082926.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082926.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082926.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082926.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082928.png,old,0.09698816201934778
+Sparse,old/f_0064722.png,new/f_0082928.png,new,0.09724723437098019
+RoMa confidence,old/f_0064722.png,new/f_0082928.png,old,0.15570888596303453
+RoMa confidence,old/f_0064722.png,new/f_0082928.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082928.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082928.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082928.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082928.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082928.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082928.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082942.png,old,0.16164693669891297
+Sparse,old/f_0064722.png,new/f_0082942.png,new,0.1628295267162269
+RoMa confidence,old/f_0064722.png,new/f_0082942.png,old,0.002345896587013703
+RoMa confidence,old/f_0064722.png,new/f_0082942.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082942.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082942.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082942.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082942.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082942.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082942.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082946.png,old,0.2120104040513634
+Sparse,old/f_0064722.png,new/f_0082946.png,new,0.2343841829987008
+RoMa confidence,old/f_0064722.png,new/f_0082946.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082946.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082946.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082946.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082946.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082946.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082946.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082946.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082952.png,old,0.07704804102973131
+Sparse,old/f_0064722.png,new/f_0082952.png,new,0.08320782329951362
+RoMa confidence,old/f_0064722.png,new/f_0082952.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082952.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082952.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082952.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082952.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082952.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082952.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082952.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082958.png,old,0.03232938733978259
+Sparse,old/f_0064722.png,new/f_0082958.png,new,0.03251306051852802
+RoMa confidence,old/f_0064722.png,new/f_0082958.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082958.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082958.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082958.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082958.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082958.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082958.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082958.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082968.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082968.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082968.png,old,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082968.png,new,0.0010534006406180752
+RoMa FB,old/f_0064722.png,new/f_0082968.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082968.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082968.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082968.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082968.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082968.png,new,0.0
+Sparse,old/f_0064722.png,new/f_0082976.png,old,0.0
+Sparse,old/f_0064722.png,new/f_0082976.png,new,0.0
+RoMa confidence,old/f_0064722.png,new/f_0082976.png,old,0.015101709278900713
+RoMa confidence,old/f_0064722.png,new/f_0082976.png,new,0.0
+RoMa FB,old/f_0064722.png,new/f_0082976.png,old,0.0
+RoMa FB,old/f_0064722.png,new/f_0082976.png,new,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082976.png,old,0.0
+RoMa FB SfM,old/f_0064722.png,new/f_0082976.png,new,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082976.png,old,0.0
+RoMa FB COLMAP,old/f_0064722.png,new/f_0082976.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082412.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082412.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082412.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082412.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082412.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082412.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082412.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082412.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082412.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082412.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082452.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082452.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082452.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082452.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082452.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082452.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082452.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082452.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082452.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082452.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082492.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082492.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082492.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082492.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082492.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082492.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082492.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082492.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082492.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082492.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082518.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082518.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082518.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082518.png,new,0.014453750931790035
+RoMa FB,old/f_0064886.png,new/f_0082518.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082518.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082518.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082518.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082518.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082518.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082558.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082558.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082558.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082558.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082558.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082558.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082558.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082558.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082558.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082558.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082620.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082620.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082620.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082620.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082620.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082620.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082620.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082620.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082620.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082620.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082642.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082642.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082642.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082642.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082642.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082642.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082642.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082642.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082642.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082642.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082670.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082670.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082670.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082670.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082670.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082670.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082670.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082670.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082670.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082670.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082702.png,old,0.12926637667225552
+Sparse,old/f_0064886.png,new/f_0082702.png,new,0.12639676119296842
+RoMa confidence,old/f_0064886.png,new/f_0082702.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082702.png,new,0.008724602425732739
+RoMa FB,old/f_0064886.png,new/f_0082702.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082702.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082702.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082702.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082702.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082702.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082724.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082724.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082724.png,old,0.06888344335142867
+RoMa confidence,old/f_0064886.png,new/f_0082724.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082724.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082724.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082724.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082724.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082724.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082724.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082776.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082776.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082776.png,old,0.4612259494190341
+RoMa confidence,old/f_0064886.png,new/f_0082776.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082776.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082776.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082776.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082776.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082776.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082776.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082864.png,old,0.03231659416806388
+Sparse,old/f_0064886.png,new/f_0082864.png,new,0.03295932102303939
+RoMa confidence,old/f_0064886.png,new/f_0082864.png,old,2.2514626739673345
+RoMa confidence,old/f_0064886.png,new/f_0082864.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082864.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082864.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082864.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082864.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082864.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082864.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082868.png,old,0.32770931773147766
+Sparse,old/f_0064886.png,new/f_0082868.png,new,0.33646505991172154
+RoMa confidence,old/f_0064886.png,new/f_0082868.png,old,11.258192732943288
+RoMa confidence,old/f_0064886.png,new/f_0082868.png,new,2.327779791007004
+RoMa FB,old/f_0064886.png,new/f_0082868.png,old,2.8835781871050195
+RoMa FB,old/f_0064886.png,new/f_0082868.png,new,1.8961153916984987
+RoMa FB SfM,old/f_0064886.png,new/f_0082868.png,old,0.415645628392876
+RoMa FB SfM,old/f_0064886.png,new/f_0082868.png,new,0.3516880432005988
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082868.png,old,2.232702927692903
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082868.png,new,1.431331721429802
+Sparse,old/f_0064886.png,new/f_0082872.png,old,0.2241643119276812
+Sparse,old/f_0064886.png,new/f_0082872.png,new,0.2307913160626339
+RoMa confidence,old/f_0064886.png,new/f_0082872.png,old,23.441328893526716
+RoMa confidence,old/f_0064886.png,new/f_0082872.png,new,6.29394053166663
+RoMa FB,old/f_0064886.png,new/f_0082872.png,old,7.358437195886926
+RoMa FB,old/f_0064886.png,new/f_0082872.png,new,4.540957176616091
+RoMa FB SfM,old/f_0064886.png,new/f_0082872.png,old,0.10090691648395456
+RoMa FB SfM,old/f_0064886.png,new/f_0082872.png,new,0.04328717507012081
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082872.png,old,6.108642380611802
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082872.png,new,3.7672357310600204
+Sparse,old/f_0064886.png,new/f_0082876.png,old,0.3425852102850309
+Sparse,old/f_0064886.png,new/f_0082876.png,new,0.3238413148250451
+RoMa confidence,old/f_0064886.png,new/f_0082876.png,old,3.420575924210625
+RoMa confidence,old/f_0064886.png,new/f_0082876.png,new,2.3593524932117877
+RoMa FB,old/f_0064886.png,new/f_0082876.png,old,1.3457919544138166
+RoMa FB,old/f_0064886.png,new/f_0082876.png,new,0.8782547151148904
+RoMa FB SfM,old/f_0064886.png,new/f_0082876.png,old,0.11724841421519774
+RoMa FB SfM,old/f_0064886.png,new/f_0082876.png,new,0.08359795027497205
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082876.png,old,1.1615653835781872
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082876.png,new,0.7957557738268811
+Sparse,old/f_0064886.png,new/f_0082882.png,old,0.13315023039313392
+Sparse,old/f_0064886.png,new/f_0082882.png,new,0.14337739371759864
+RoMa confidence,old/f_0064886.png,new/f_0082882.png,old,19.125341486006402
+RoMa confidence,old/f_0064886.png,new/f_0082882.png,new,9.622662859150694
+RoMa FB,old/f_0064886.png,new/f_0082882.png,old,10.792569967991183
+RoMa FB,old/f_0064886.png,new/f_0082882.png,new,7.168795242788698
+RoMa FB SfM,old/f_0064886.png,new/f_0082882.png,old,2.2098394869209392
+RoMa FB SfM,old/f_0064886.png,new/f_0082882.png,new,1.9788462511948117
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082882.png,old,7.993117518085568
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082882.png,new,6.047905618071209
+Sparse,old/f_0064886.png,new/f_0082886.png,old,0.03231659416806388
+Sparse,old/f_0064886.png,new/f_0082886.png,new,0.034971439990674286
+RoMa confidence,old/f_0064886.png,new/f_0082886.png,old,2.276524522505833
+RoMa confidence,old/f_0064886.png,new/f_0082886.png,new,2.428730822209481
+RoMa FB,old/f_0064886.png,new/f_0082886.png,old,1.0185223182356458
+RoMa FB,old/f_0064886.png,new/f_0082886.png,new,0.5019710093899505
+RoMa FB SfM,old/f_0064886.png,new/f_0082886.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082886.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082886.png,old,0.2907760672536904
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082886.png,new,0.14876739551588425
+Sparse,old/f_0064886.png,new/f_0082918.png,old,0.03231659416806388
+Sparse,old/f_0064886.png,new/f_0082918.png,new,0.03358707697228876
+RoMa confidence,old/f_0064886.png,new/f_0082918.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082918.png,new,0.011348014668641779
+RoMa FB,old/f_0064886.png,new/f_0082918.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082918.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082918.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082918.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082918.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082918.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082924.png,old,0.21002122196297296
+Sparse,old/f_0064886.png,new/f_0082924.png,new,0.20158095345387633
+RoMa confidence,old/f_0064886.png,new/f_0082924.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082924.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082924.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082924.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082924.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082924.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082924.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082924.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082926.png,old,0.06463318833612776
+Sparse,old/f_0064886.png,new/f_0082926.png,new,0.06557479429811551
+RoMa confidence,old/f_0064886.png,new/f_0082926.png,old,0.011871401939288772
+RoMa confidence,old/f_0064886.png,new/f_0082926.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082926.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082926.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082926.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082926.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082926.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082926.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082928.png,old,0.06463318833612776
+Sparse,old/f_0064886.png,new/f_0082928.png,new,0.06483148958065346
+RoMa confidence,old/f_0064886.png,new/f_0082928.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082928.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082928.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082928.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082928.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082928.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082928.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082928.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082942.png,old,0.12926637667225552
+Sparse,old/f_0064886.png,new/f_0082942.png,new,0.13026362137298153
+RoMa confidence,old/f_0064886.png,new/f_0082942.png,old,0.1140973630831643
+RoMa confidence,old/f_0064886.png,new/f_0082942.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082942.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082942.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082942.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082942.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082942.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082942.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082946.png,old,0.03231659416806388
+Sparse,old/f_0064886.png,new/f_0082946.png,new,0.03432860335517338
+RoMa confidence,old/f_0064886.png,new/f_0082946.png,old,0.0036640129442249295
+RoMa confidence,old/f_0064886.png,new/f_0082946.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082946.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082946.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082946.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082946.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082946.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082946.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082952.png,old,0.03231659416806388
+Sparse,old/f_0064886.png,new/f_0082952.png,new,0.032415768617566704
+RoMa confidence,old/f_0064886.png,new/f_0082952.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082952.png,new,0.01367195683189888
+RoMa FB,old/f_0064886.png,new/f_0082952.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082952.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082952.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082952.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082952.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082952.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082958.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082958.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082958.png,old,0.33906775785857496
+RoMa confidence,old/f_0064886.png,new/f_0082958.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082958.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082958.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082958.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082958.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082958.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082958.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082968.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082968.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082968.png,old,0.07599162846322503
+RoMa confidence,old/f_0064886.png,new/f_0082968.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082968.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082968.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082968.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082968.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082968.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082968.png,new,0.0
+Sparse,old/f_0064886.png,new/f_0082976.png,old,0.0
+Sparse,old/f_0064886.png,new/f_0082976.png,new,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082976.png,old,0.0
+RoMa confidence,old/f_0064886.png,new/f_0082976.png,new,0.0
+RoMa FB,old/f_0064886.png,new/f_0082976.png,old,0.0
+RoMa FB,old/f_0064886.png,new/f_0082976.png,new,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082976.png,old,0.0
+RoMa FB SfM,old/f_0064886.png,new/f_0082976.png,new,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082976.png,old,0.0
+RoMa FB COLMAP,old/f_0064886.png,new/f_0082976.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082412.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082412.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082412.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082412.png,new,0.06807621601874443
+RoMa FB,old/f_0064962.png,new/f_0082412.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082412.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082412.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082412.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082412.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082412.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082452.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082452.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082452.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082452.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082452.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082452.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082452.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082452.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082452.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082452.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082492.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082492.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082492.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082492.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082492.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082492.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082492.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082492.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082492.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082492.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082518.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082518.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082518.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082518.png,new,0.017681999870870043
+RoMa FB,old/f_0064962.png,new/f_0082518.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082518.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082518.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082518.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082518.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082518.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082558.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082558.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082558.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082558.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082558.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082558.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082558.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082558.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082558.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082558.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082620.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082620.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082620.png,old,0.07938283878020418
+RoMa confidence,old/f_0064962.png,new/f_0082620.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082620.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082620.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082620.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082620.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082620.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082620.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082642.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082642.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082642.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082642.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082642.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082642.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082642.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082642.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082642.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082642.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082670.png,old,0.14761392941383625
+Sparse,old/f_0064962.png,new/f_0082670.png,new,0.14451089776569565
+RoMa confidence,old/f_0064962.png,new/f_0082670.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082670.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082670.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082670.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082670.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082670.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082670.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082670.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082702.png,old,0.6479018939630158
+Sparse,old/f_0064962.png,new/f_0082702.png,new,0.5164378108139615
+RoMa confidence,old/f_0064962.png,new/f_0082702.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082702.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082702.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082702.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082702.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082702.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082702.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082702.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082724.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082724.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082724.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082724.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082724.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082724.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082724.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082724.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082724.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082724.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082776.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082776.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082776.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082776.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082776.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082776.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082776.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082776.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082776.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082776.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082864.png,old,0.3451906251948805
+Sparse,old/f_0064962.png,new/f_0082864.png,new,0.2957370369346187
+RoMa confidence,old/f_0064962.png,new/f_0082864.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082864.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082864.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082864.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082864.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082864.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082864.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082864.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082868.png,old,1.0776110314266534
+Sparse,old/f_0064962.png,new/f_0082868.png,new,0.8226351652399142
+RoMa confidence,old/f_0064962.png,new/f_0082868.png,old,0.05553864044049405
+RoMa confidence,old/f_0064962.png,new/f_0082868.png,new,0.037203485988914695
+RoMa FB,old/f_0064962.png,new/f_0082868.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082868.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082868.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082868.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082868.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082868.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082872.png,old,1.6789250301720817
+Sparse,old/f_0064962.png,new/f_0082872.png,new,1.3945390431178546
+RoMa confidence,old/f_0064962.png,new/f_0082872.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082872.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082872.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082872.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082872.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082872.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082872.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082872.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082876.png,old,1.784132969923295
+Sparse,old/f_0064962.png,new/f_0082876.png,new,1.4947254895352364
+RoMa confidence,old/f_0064962.png,new/f_0082876.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082876.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082876.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082876.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082876.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082876.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082876.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082876.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082882.png,old,1.297197756444353
+Sparse,old/f_0064962.png,new/f_0082882.png,new,1.0804670261771685
+RoMa confidence,old/f_0064962.png,new/f_0082882.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082882.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082882.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082882.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082882.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082882.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082882.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082882.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082886.png,old,0.1462933276596369
+Sparse,old/f_0064962.png,new/f_0082886.png,new,0.15067060313442435
+RoMa confidence,old/f_0064962.png,new/f_0082886.png,old,0.41929105695828733
+RoMa confidence,old/f_0064962.png,new/f_0082886.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082886.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082886.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082886.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082886.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082886.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082886.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082918.png,old,0.2832690762757563
+Sparse,old/f_0064962.png,new/f_0082918.png,new,0.24066930438193304
+RoMa confidence,old/f_0064962.png,new/f_0082918.png,old,0.01606732134275852
+RoMa confidence,old/f_0064962.png,new/f_0082918.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082918.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082918.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082918.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082918.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082918.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082918.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082924.png,old,0.6692516223225716
+Sparse,old/f_0064962.png,new/f_0082924.png,new,0.6927655419741264
+RoMa confidence,old/f_0064962.png,new/f_0082924.png,old,0.00836381110992909
+RoMa confidence,old/f_0064962.png,new/f_0082924.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082924.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082924.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082924.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082924.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082924.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082924.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082926.png,old,0.19412845786730154
+Sparse,old/f_0064962.png,new/f_0082926.png,new,0.19672438289434652
+RoMa confidence,old/f_0064962.png,new/f_0082926.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082926.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082926.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082926.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082926.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082926.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082926.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082926.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082928.png,old,1.2074702039229208
+Sparse,old/f_0064962.png,new/f_0082928.png,new,1.2447351979124555
+RoMa confidence,old/f_0064962.png,new/f_0082928.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082928.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082928.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082928.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082928.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082928.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082928.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082928.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082942.png,old,0.09706422893365077
+Sparse,old/f_0064962.png,new/f_0082942.png,new,0.09769771602973615
+RoMa confidence,old/f_0064962.png,new/f_0082942.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082942.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082942.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082942.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082942.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082942.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082942.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082942.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082946.png,old,0.06470948595576718
+Sparse,old/f_0064962.png,new/f_0082946.png,new,0.06865720671034677
+RoMa confidence,old/f_0064962.png,new/f_0082946.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082946.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082946.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082946.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082946.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082946.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082946.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082946.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082952.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082952.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082952.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082952.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082952.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082952.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082952.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082952.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082952.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082952.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082958.png,old,0.03235474297788359
+Sparse,old/f_0064962.png,new/f_0082958.png,new,0.03251306051852802
+RoMa confidence,old/f_0064962.png,new/f_0082958.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082958.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082958.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082958.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082958.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082958.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082958.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082958.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082968.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082968.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082968.png,old,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082968.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082968.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082968.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082968.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082968.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082968.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082968.png,new,0.0
+Sparse,old/f_0064962.png,new/f_0082976.png,old,0.0
+Sparse,old/f_0064962.png,new/f_0082976.png,new,0.0
+RoMa confidence,old/f_0064962.png,new/f_0082976.png,old,0.4792317032461125
+RoMa confidence,old/f_0064962.png,new/f_0082976.png,new,0.0
+RoMa FB,old/f_0064962.png,new/f_0082976.png,old,0.0
+RoMa FB,old/f_0064962.png,new/f_0082976.png,new,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082976.png,old,0.0
+RoMa FB SfM,old/f_0064962.png,new/f_0082976.png,new,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082976.png,old,0.0
+RoMa FB COLMAP,old/f_0064962.png,new/f_0082976.png,new,0.0
